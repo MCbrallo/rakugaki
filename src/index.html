@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Rakugaki 落書き · Ink Calligraphy Fighting Game</title>
+<meta name="description" content="A one on one fighting game where every attack is a brushstroke. Cast spells by drawing sumi-e calligraphy in real time, and duel across hand painted ink arenas. Play free in your browser.">
+<meta name="theme-color" content="#0b0d13">
+<link rel="canonical" href="https://rakugaki-game.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rakugaki 落書き">
+<meta property="og:url" content="https://rakugaki-game.vercel.app/">
+<meta property="og:title" content="Rakugaki 落書き · Ink Calligraphy Fighting Game">
+<meta property="og:description" content="Cast spells by drawing sumi-e calligraphy in real time, and duel across hand painted ink arenas. Play free in your browser.">
+<meta property="og:image" content="https://rakugaki-game.vercel.app/og.jpg">
+<meta property="og:image:secure_url" content="https://rakugaki-game.vercel.app/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rakugaki 落書き, an ink calligraphy fighting game">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rakugaki 落書き · Ink Calligraphy Fighting Game">
+<meta name="twitter:description" content="Cast spells by drawing sumi-e calligraphy in real time, and duel across hand painted ink arenas. Play free in your browser.">
+<meta name="twitter:image" content="https://rakugaki-game.vercel.app/og.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Rakugaki 落書き","alternateName":"Rakugaki","description":"A one on one fighting game where every attack is a brushstroke. Cast spells by drawing sumi-e calligraphy in real time and duel across hand painted ink arenas.","genre":["Fighting","Indie"],"gamePlatform":"Web browser","applicationCategory":"GameApplication","operatingSystem":"Any","url":"https://rakugaki-game.vercel.app/","image":"https://rakugaki-game.vercel.app/og.jpg","inLanguage":["en","es"],"author":{"@type":"Person","name":"Michael Cebral","url":"https://mcebral.com"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<style>/*@include styles/fonts.css*/</style>
+<style>
+html,body{margin:0;height:100%;background:#DCD3BD;overflow:hidden;overscroll-behavior:none}
+#c{position:absolute;inset:0;margin:auto;display:block;cursor:crosshair;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+/* margenes seguros reales del dispositivo (notch, isla dinamica, barra de gestos) */
+:root{--sat:env(safe-area-inset-top,0px);--sar:env(safe-area-inset-right,0px);
+      --sab:env(safe-area-inset-bottom,0px);--sal:env(safe-area-inset-left,0px)}
+</style>
+<style>/*@include styles/game.css*/</style>
+</head>
+<body>
+<canvas id="c" width="1280" height="720"></canvas>
+<div id="ui" aria-hidden="false"><div id="stage"><section class="screen" id="scr-menu"></section><section class="screen" id="scr-select"></section><section class="screen" id="scr-howto"></section><section class="screen" id="scr-settings"></section><section class="screen" id="scr-lobby"></section><section class="screen" id="scr-credits"></section></div></div>
+<button id="fsbtn" type="button" aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/></svg></button>
+<script>/*@include src/game.js*/</script>
+</body>
+</html>

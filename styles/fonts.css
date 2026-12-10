@@ -1,0 +1,11 @@
+
+/* Fuentes empotradas y subconjuntadas · Yuji Syuku + Zen Kaku Gothic New · SIL OFL 1.1 */
+@font-face{font-family:'Yuji Syuku';font-style:normal;font-weight:400;font-display:swap;src:url(@asset(assets/fonts/yuji-syuku-400.woff2)) format('woff2')}
+@font-face{font-family:'Zen Kaku Gothic New';font-style:normal;font-weight:400;font-display:swap;src:url(@asset(assets/fonts/zen-kaku-gothic-new-400.woff2)) format('woff2')}
+@font-face{font-family:'Zen Kaku Gothic New';font-style:normal;font-weight:700;font-display:swap;src:url(@asset(assets/fonts/zen-kaku-gothic-new-700.woff2)) format('woff2')}
+
+/* Shippori Mincho B1 + Marcellus · subconjuntos · SIL OFL 1.1 */
+@font-face{font-family:'Shippori Mincho B1';font-style:normal;font-weight:400;font-display:swap;src:url(@asset(assets/fonts/shippori-mincho-b1-400.woff2)) format('woff2')}
+@font-face{font-family:'Shippori Mincho B1';font-style:normal;font-weight:600;font-display:swap;src:url(@asset(assets/fonts/shippori-mincho-b1-600.woff2)) format('woff2')}
+@font-face{font-family:'Shippori Mincho B1';font-style:normal;font-weight:700;font-display:swap;src:url(@asset(assets/fonts/shippori-mincho-b1-700.woff2)) format('woff2')}
+@font-face{font-family:'Marcellus';font-style:normal;font-weight:400;font-display:swap;src:url(@asset(assets/fonts/marcellus-400.woff2)) format('woff2')}
